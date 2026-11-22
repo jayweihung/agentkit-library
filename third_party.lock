@@ -44,11 +44,11 @@ ponytail	https://github.com/dietrichgebert/ponytail	.	-	96608e078b2d5ea607c5c3b8
 pptx	https://github.com/anthropics/skills	skills/pptx	-	1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064	Apache-2.0	2026-11-15
 pr	https://github.com/mattpocock/skills	skills/engineering/pr	-	5863806dd4e15c63174bee4e7515a4256792ecfa	MIT	2026-11-14
 prototype	https://github.com/mattpocock/skills	skills/engineering/prototype	-	5863806dd4e15c63174bee4e7515a4256792ecfa	MIT	2026-11-14
-rea	https://github.com/morluto/rea	.	-	94232d0d5f1addb2b0a45477bc67bd681e3d9282	MIT	2026-11-22	-	2026-11-22
 receiving-code-review	https://github.com/obra/superpowers	skills/receiving-code-review	-	22f0b463e7a5e579904dd6211a520321035526f7	MIT	2026-11-15
 requesting-code-review	https://github.com/obra/superpowers	skills/requesting-code-review	-	22f0b463e7a5e579904dd6211a520321035526f7	MIT	2026-11-15
 research	https://github.com/mattpocock/skills	skills/engineering/research	-	5863806dd4e15c63174bee4e7515a4256792ecfa	MIT	2026-11-14
 retro	https://github.com/mattpocock/skills	skills/engineering/retro	-	5863806dd4e15c63174bee4e7515a4256792ecfa	MIT	2026-11-14
+reverse-engineer-anything	https://github.com/morluto/rea	.cursor-plugin/skills/reverse-engineer-anything	-	26917581d63ba53345ef70fe02cdc14486b2888a	MIT	2026-11-22	-	2026-11-22
 scaffold-exercises	https://github.com/mattpocock/skills	skills/misc/scaffold-exercises	-	5863806dd4e15c63174bee4e7515a4256792ecfa	MIT	2026-11-14
 security-audit	https://github.com/cloudflare/security-audit-skill	skills/security-audit	-	c1c8a8c1471069fb0e188eeaff69b8e8db6564a8	MIT	2026-11-18
 setup-matt-pocock-skills	https://github.com/mattpocock/skills	skills/engineering/setup-matt-pocock-skills	-	5863806dd4e15c63174bee4e7515a4256792ecfa	MIT	2026-11-14

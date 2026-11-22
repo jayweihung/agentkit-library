@@ -1,0 +1,6 @@
+# 用 kit new mcp --config 從貼上的設定建立。${名字} 是環境變數：值不放在這裡，每台電腦自己設定。
+command: npx
+args:
+  - -y
+  - rea-agents@6.10.1
+  - mcp
