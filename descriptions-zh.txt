@@ -1,5 +1,5 @@
 plugin:diagram-design	70b7cb96c1c5	照你的品牌畫出單一 HTML／SVG 的圖：架構、流程、時序、狀態、資料表、時間軸、甘特、組織圖和各種圖表；可重畫 draw.io、Mermaid 的檔，匯出 SVG 和 PNG。
-plugin:nvim-jay	343f649f3377	nvim-jay 給 Claude Code、Codex、omp 的 hook：跑指令前先存一份它會動的檔案，讓 nvim-jay 標出改了什麼；agent 停下前提醒它回覆問它的 agent。這台跑過 nvim-jay 才有作用。
+plugin:nvim-jay	d807ded75774	nvim-jay 給 Claude Code、Codex、omp 的 hook：跑指令前先存一份它會動的檔案，讓 nvim-jay 標出改了什麼；agent 停下前提醒它回覆問它的 agent。hook 檔外掛自己帶（從 herdr-jay 的 nvim.js 匯出），kit sync 到哪台那台就是最新的；沒有才用那台 nvim-jay 寫的 ~/.config/nvim-jay。
 plugin:ponytail	714e9929b6ee	偷懶的資深工程師模式：用最少、最簡單又真的能用的改法解決問題，不加沒人要的抽象，回覆短而清楚、說出省掉什麼和風險。含 review、整個 repo 稽核、捷徑清單等指令。
 plugin:superpowers	0aecc27f8cae	Claude Code 的核心技能包：TDD、除錯、協作流程和實用技巧。
 plugin:unslop	620ea5269179	把 AI 套版感的介面改成有自己個性、設計過的樣子。
