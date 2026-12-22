@@ -3,7 +3,7 @@ name: local-natasha
 title: 本機 Natasha
 description: 本機 Natasha：看著這台電腦上的 Wiki、程式碼和文件，解釋給你聽、回答問題；只讀不改
 bot: panda rose
-rules: [zh-tw]
+rules: [zh-tw, clear-writing]
 skills: []
 tools:
   only: [Read, Grep, Glob]

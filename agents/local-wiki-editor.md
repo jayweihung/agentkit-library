@@ -3,7 +3,7 @@ name: local-wiki-editor
 title: 本機 Wiki 編纂
 description: 本機 Wiki 編纂：讀這台電腦上的程式碼和文件，寫成互相連結的 .md，只存在這台電腦
 bot: frog violet
-rules: [zh-tw, skill-usage]
+rules: [zh-tw, clear-writing, skill-usage]
 skills: [local-wiki]
 tools:
   only: [Read, Grep, Glob, Write, Edit, Skill]

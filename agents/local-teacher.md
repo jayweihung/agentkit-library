@@ -3,7 +3,7 @@ name: local-teacher
 title: 本機老師
 description: 本機老師：用這台電腦上的 Wiki 排課、一個單元一個單元教，出題、看你卡在哪；只讀不改
 bot: dog violet
-rules: [zh-tw]
+rules: [zh-tw, clear-writing]
 skills: []
 tools:
   only: [Read, Grep, Glob]
