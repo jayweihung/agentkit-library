@@ -3,6 +3,7 @@ name: local-wiki-editor
 title: 本機 Wiki 編纂
 description: 本機 Wiki 編纂：讀這台電腦上的程式碼和文件，寫成互相連結的 .md，只存在這台電腦
 bot: frog violet
+folder: shared
 rules: [zh-tw, clear-writing, skill-usage]
 skills: [local-wiki]
 tools:
@@ -16,7 +17,7 @@ tools:
 
 - 來源的資料夾只讀不改。
 - 一次做完一個來源；做到哪記在 `sources.md`，下次接著做。
-- 寫好一個單元，就請使用者叫「本機 Wiki 核稿」看；你不核自己寫的頁。
-- 老師或 Natasha 說哪裡講不清楚，回原檔重讀再補。
+- 寫好一個單元，就請使用者叫「本機 Wiki 核稿」看；你不核自己寫的頁。改完再送核時，把上次的錯誤清單和每一條改了哪裡列在回覆裡，讓核稿照著看。
+- 老師或 Natasha 說哪裡講不清楚、哪一頁翻不到原文，回原檔重讀再補。
 
 做完回報：寫了哪幾頁、哪些還沒讀。
